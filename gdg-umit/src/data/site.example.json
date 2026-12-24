@@ -1,0 +1,9 @@
+{
+  "joinUrl": "#",
+  "socialLinks": [
+    { "label": "Instagram", "url": "#" },
+    { "label": "LinkedIn", "url": "#" },
+    { "label": "GitHub", "url": "#" },
+    { "label": "Medium", "url": "#" }
+  ]
+}

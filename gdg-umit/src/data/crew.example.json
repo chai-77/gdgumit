@@ -1,0 +1,73 @@
+{
+  "organizers": [
+    { "name": "Organizer 1", "role": "Organizer", "image": "", "github": "", "linkedin": "" },
+    { "name": "Organizer 2", "role": "Organizer", "image": "", "github": "", "linkedin": "" },
+    { "name": "Organizer 3", "role": "Organizer", "image": "", "github": "", "linkedin": "" }
+  ],
+  "domains": [
+    {
+      "name": "Technical",
+      "color": "blue",
+      "heads": [
+        { "name": "Name Here", "role": "Technical Head", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "Co-Technical Head", "image": "", "github": "", "linkedin": "" }
+      ],
+      "team": [
+        { "name": "Name Here", "role": "Technical Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "Technical Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "Technical Workforce", "image": "", "github": "", "linkedin": "" }
+      ]
+    },
+    {
+      "name": "UI/UX",
+      "color": "red",
+      "heads": [
+        { "name": "Name Here", "role": "UI/UX Head", "image": "", "github": "", "linkedin": "" }
+      ],
+      "team": [
+        { "name": "Name Here", "role": "UI/UX Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "UI/UX Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "UI/UX Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "UI/UX Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "UI/UX Workforce", "image": "", "github": "", "linkedin": "" }
+      ]
+    },
+    {
+      "name": "Content & Socials",
+      "color": "yellow",
+      "heads": [
+        { "name": "Name Here", "role": "Content Design & Creatives Head", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "Social Media Head", "image": "", "github": "", "linkedin": "" }
+      ],
+      "team": [
+        { "name": "Name Here", "role": "Content & Socials Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "Content & Socials Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "Content & Socials Workforce", "image": "", "github": "", "linkedin": "" }
+      ]
+    },
+    {
+      "name": "PR",
+      "color": "blue",
+      "heads": [
+        { "name": "Name Here", "role": "PR, Marketing & Outreach Head", "image": "", "github": "", "linkedin": "" }
+      ],
+      "team": [
+        { "name": "Name Here", "role": "PR Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "PR Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "PR Workforce", "image": "", "github": "", "linkedin": "" }
+      ]
+    },
+    {
+      "name": "Management",
+      "color": "green",
+      "heads": [
+        { "name": "Name Here", "role": "Head of Operations", "image": "", "github": "", "linkedin": "" }
+      ],
+      "team": [
+        { "name": "Name Here", "role": "Management Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "Management Workforce", "image": "", "github": "", "linkedin": "" },
+        { "name": "Name Here", "role": "Management Workforce", "image": "", "github": "", "linkedin": "" }
+      ]
+    }
+  ]
+}

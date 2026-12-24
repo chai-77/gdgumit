@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Placeholder Event One",
+    "status": "upcoming",
+    "date": "2026-12-05",
+    "time": "10:00 AM",
+    "venue": "Venue TBA",
+    "poster": "",
+    "lumaUrl": "https://lu.ma/"
+  },
+  {
+    "title": "Placeholder Event Two",
+    "status": "upcoming",
+    "date": "2027-01-18",
+    "time": "2:00 PM",
+    "venue": "Venue TBA",
+    "poster": "",
+    "lumaUrl": "https://lu.ma/"
+  },
+  {
+    "title": "Placeholder Past Event",
+    "status": "past",
+    "date": "2026-09-14",
+    "venue": "Venue TBA",
+    "poster": "",
+    "lumaUrl": "https://lu.ma/"
+  },
+  {
+    "title": "Placeholder Past Workshop",
+    "status": "past",
+    "date": "2026-08-02",
+    "venue": "Venue TBA",
+    "poster": "",
+    "lumaUrl": "https://lu.ma/"
+  },
+  {
+    "title": "Placeholder Past Hackathon",
+    "status": "past",
+    "date": "2026-03-22",
+    "venue": "Venue TBA",
+    "poster": "",
+    "lumaUrl": "https://lu.ma/"
+  }
+]

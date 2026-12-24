@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Placeholder question",
+    "answer": "Placeholder answer",
+    "color": "blue",
+    "shape": "50%"
+  },
+  {
+    "question": "Placeholder question",
+    "answer": "Placeholder answer",
+    "color": "red",
+    "shape": "30%"
+  },
+  {
+    "question": "Placeholder question",
+    "answer": "Placeholder answer",
+    "color": "yellow",
+    "shape": "50% 50% 50% 10%"
+  },
+  {
+    "question": "Placeholder question",
+    "answer": "Placeholder answer",
+    "color": "green",
+    "shape": "20% 50%"
+  }
+]
